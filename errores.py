@@ -1,0 +1,22 @@
+#Ejercicio 1: convertir un texto en numero sin que el programs se caiga 
+
+#texto_ingresado= input("Escribe tu numero preferido:")
+
+#try:
+    #numero_favorito= int(texto_ingresado)
+   # print("Tu numero favorito multiplicado por 2 es:", numero_favorito*2)
+#except ValueError:
+    #print("Esto no es un numero entero. Ejemplo 7")
+
+# Ejercicio 2
+
+try:
+    total_cuenta=float(input("Total de cuenta en dolares:"))
+    numero_amigos=int(input("Entre cuantas personas se divide la cuenta"))
+    pago_por_persona=total_cuenta/numero_amigos
+    print("Cada persona paga:",round(pago_por_persona,2) , "dolares")
+except ValueError:
+    print("Error escribe solo numeros(usa punto para decimales)")
+except ZeroDivisionError:
+    print("Error: no se puede dividir la cuneta en tre 0 personas")
+    
