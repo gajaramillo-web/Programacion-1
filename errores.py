@@ -49,4 +49,3 @@ while True:
         print("Escribe solo numeros enteros, intenta otra vez")
     print("Gracias, registraste:", edad_usuario, "años")
 
-    
