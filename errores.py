@@ -37,7 +37,7 @@
 # finally:
 #     print("Fin del registro")
 
-# 4 Pedir la edad hasta que sea valido 
+# # 4 Pedir la edad hasta que sea valido 
 while True:
     try:
         edad_usuario= int(input("Cuantos años tienes?:"))
